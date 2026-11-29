@@ -1,0 +1,14 @@
+{
+  "features": [
+    "North America",
+    "Europe",
+    "Japan"
+  ],
+  "target": "Global",
+  "r2": 1.0,
+  "rmse": 0.0048,
+  "mae": 0.003,
+  "n_train": 827,
+  "n_test": 207,
+  "sklearn_version": "1.9.1"
+}
